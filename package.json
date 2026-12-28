@@ -1,0 +1,13 @@
+{
+  "name": "rasp-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rasp: Shop für Tastaturgehäuse aus Nussbaum, mit 3D-Modell, Admin-Bereich und Besucherkarte. Ohne Pakete.",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "test": "node --test --test-concurrency=4 \"test/*.test.mjs\"",
+    "admin-reset": "node server/admin-reset.mjs"
+  },
+  "engines": { "node": ">=22.13" }
+}
