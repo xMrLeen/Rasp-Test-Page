@@ -1,0 +1,1 @@
+const g = /(?:^|; )rasp_sprache=(de|en)/.exec(document.cookie)?.[1], z = Intl.DateTimeFormat().resolvedOptions().timeZone; location.replace('/Rasp-Test-Page/' + (g || (/^Europe\/(Zurich|Vaduz|Berlin|Busingen|Vienna)$/.test(z) ? 'de' : 'en')) + '/');
